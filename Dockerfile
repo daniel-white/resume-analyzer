@@ -53,7 +53,7 @@ RUN --mount=type=cache,id=resume-analyzer-cargo-registry,target=/usr/local/cargo
     --mount=type=cache,id=resume-analyzer-cargo-git,target=/usr/local/cargo/git,sharing=locked \
     cargo build --release --locked -p app --bin resume-analyzer
 
-FROM debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc
+FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
 ARG VERSION=dev
 ARG GIT_SHA=unknown
 ARG BUILD_DATE=1970-01-01T00:00:00Z
