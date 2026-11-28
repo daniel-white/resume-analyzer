@@ -8,7 +8,7 @@
     # pins minikube 1.37.0 (K8s 1.34, containerd 1.x), which cannot mount an
     # OCI image as a pod volume. 26.05 is the last branch that supports
     # x86_64-darwin, which this Intel Mac needs.
-    minikube-nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    minikube-nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     rust-overlay = {
       url = "github:oxalica/rust-overlay";
       inputs.nixpkgs.follows = "nixpkgs";
